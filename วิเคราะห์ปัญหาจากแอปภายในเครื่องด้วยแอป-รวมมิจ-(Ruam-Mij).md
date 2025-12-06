@@ -11,25 +11,25 @@
 
 แอปรวมมิจจะแสดงข้อมูลการเปิดใช้งานในส่วนนี้ทั้งหมดว่ามีการเปิดใช้งานอะไรอยู่บ้าง โดยอยู่ในหัวข้อที่ชื่อว่า “การตั้งค่าสำหรับนักพัฒนา” (Developer configuration)
 
-<img width="600" height="297" alt="ตัวอย่างการแสดงข้อมูลการตั้งค่าสำหรับนักพัฒนา" src="https://github.com/user-attachments/assets/e32c8051-4b29-41ec-8038-a08511a008f0" />
+<img width="600" alt="ตัวอย่างการแสดงข้อมูลการตั้งค่าสำหรับนักพัฒนา" src="https://github.com/user-attachments/assets/e32c8051-4b29-41ec-8038-a08511a008f0" />
 
 > **คำแนะนำ**: ผู้ใช้ทั่วไปไม่ควรเปิดใช้งาน Developer Options ตั้งแต่แรก เนื่องจากเป็นการตั้งค่าสำหรับนักพัฒนาแอปหรือผู้ใช้ที่มีความเชี่ยวชาญในระบบแอนดรอยด์ (Super User) เท่านั้น
 
 สำหรับการปิดการใช้งาน Developer Options หรือ USB/Wireless Debugging ทำได้โดยการเข้าไปที่เมนู "ตัวเลือกสำหรับนักพัฒนาแอป" (Developer options) ที่อยู่ใน "การตั้งค่า" (Settings) แล้วกดตัวเลือกเพื่อปิดใช้งาน
 
-<img width="800" height="545" alt="ภาพตัวอย่างการตั้งค่าสำหรับ Developer Options และ USB/Wireless Debugging" src="https://github.com/user-attachments/assets/e5487551-9367-4fbb-9eee-26e4ea833da9" />
+<img width="800" alt="ภาพตัวอย่างการตั้งค่าสำหรับ Developer Options และ USB/Wireless Debugging" src="https://github.com/user-attachments/assets/e5487551-9367-4fbb-9eee-26e4ea833da9" />
 
 # ตรวจสอบแอปที่กำลังใช้งาน Accessibility Service
 
 ในกรณีที่แอปธนาคาร/การเงินบล็อกการใช้งานเพราะมีแอปที่กำลังใช้งาน "Accessibility Service" หรือ "ความช่วยเหลือพิเศษ" อยู่ เมื่อใช้แอปรวมมิจตรวจสอบจะเห็นแอปดังกล่าวจะแสดงขึ้นมาในหัวข้อที่ชื่อว่า "Accessibility Service"
 
-<img width="600" height="232" alt="ตัวอย่างการแสดงแอปที่กำลังใช้งาน Accessibility Service" src="https://github.com/user-attachments/assets/619a941d-c93a-4b4f-8abe-cc8576f30181" />
+<img width="600" alt="ตัวอย่างการแสดงแอปที่กำลังใช้งาน Accessibility Service" src="https://github.com/user-attachments/assets/619a941d-c93a-4b4f-8abe-cc8576f30181" />
 
 เพื่อแก้ปัญหาดังกล่าว จะมี 2 วิธีด้วยกัน ระหว่าง "ปิดการใช้งานฟีเจอร์ดังกล่าว" หรือ "ลบแอปออกจากเครื่อง" โดยขึ้นอยู่กับว่าแอปนั้น จำเป็นต่อการใช้งานทั่วไปและน่าเชื่อถือหรือไม่
 
 **ปิดการใช้งาน Accessibility​ Service ในแอปที่มีปัญหา**: ให้เข้าไปที่ "การตั้งค่า" (Settings) > "การช่วยเหลือพิเศษ" (Accessibility) > เลือกแอป > กดที่ตัวเลือกเพื่อปิดการใช้งาน Accessibility Service ในแอปนั้น
 
-<img width="1200" height="866" alt="ตัวอย่างขั้นตอนการปิด Accessibility Service ในแอปใด ๆ" src="https://github.com/user-attachments/assets/a4cd8346-a67c-4658-b3e8-728ef1a4f7a5" />
+<img width="1200" alt="ตัวอย่างขั้นตอนการปิด Accessibility Service ในแอปใด ๆ" src="https://github.com/user-attachments/assets/a4cd8346-a67c-4658-b3e8-728ef1a4f7a5" />
 
 **ลบแอปออกจากเครื่อง**: สามารถลบแอปด้วยวิธีปกติได้เลย แต่ถ้าหาแอปดังกล่าวไม่เจอ ให้ดูที่หัวข้อ "การใช้แอปรวมมิจเพื่อเข้าหน้าลบแอป"
 
@@ -37,7 +37,7 @@
 
 ในกรณีที่แอปธนาคาร/การเงินบล็อกการใช้งานเพราะมีแอปที่กำลังใช้งาน "Media Projection" หรือ "การแชร์หน้าจอ" อยู่ เมื่อใช้แอปรวมมิจตรวจสอบจะเห็นแอปดังกล่าวแสดงขึ้นมาในหัวข้อที่ชื่อว่า "Media Projection"
 
-<img width="600" height="389" alt="ตัวอย่างการแสดงแอปที่กำลังใช้งาน Media Projection" src="https://github.com/user-attachments/assets/e00ef4a2-7a4b-4b78-be2c-d8fd2800dce4" />
+<img width="600" alt="ตัวอย่างการแสดงแอปที่กำลังใช้งาน Media Projection" src="https://github.com/user-attachments/assets/e00ef4a2-7a4b-4b78-be2c-d8fd2800dce4" />
 
 เพื่อแก้ปัญหาดังกล่าว จะมี 2 วิธีด้วยกัน ระหว่าง "ปิดการใช้งานฟีเจอร์ดังกล่าว" หรือ "ลบแอปออกจากเครื่อง" โดยขึ้นอยู่กับว่าแอปนั้น จำเป็นต่อการใช้งานทั่วไปและน่าเชื่อถือหรือไม่
 
@@ -51,11 +51,11 @@
 
 ในกรณีที่แอปธนาคาร/การเงินบล็อกการใช้งานเพราะมีแอปที่กำลังใช้งาน "Draw over other apps" หรือ "การแสดงทับแอปอื่นๆ" อยู่ แอปรวมมิจจะตรวจสอบเรื่องนี้ไม่ได้ เนื่องจากเป็นข้อจำกัดของระบบแอนดรอยด์ ทำให้ผู้ใช้ต้องเข้าไปตรวจสอบการทำงานดังกล่าวใน "การตั้งค่า" (Settings) ด้วยตัวเอง โดยกดปุ่มในหัวข้อที่ชื่อว่า "Draw over other apps หรือ Appear on top" ของแอปรวมมิจ
 
-<img width="600" height="296" alt="ตัวอย่างรายละเอียดในหัวข้อ Draw over other apps หรือ Appear on top" src="https://github.com/user-attachments/assets/30a69815-c419-42dd-8646-c59c54ce7e0a" />
+<img width="600" alt="ตัวอย่างรายละเอียดในหัวข้อ Draw over other apps หรือ Appear on top" src="https://github.com/user-attachments/assets/30a69815-c419-42dd-8646-c59c54ce7e0a" />
 
 สำหรับหน้าตั้งค่าของ "แสดงทับบนแอปอื่นๆ" จะแสดงรายชื่อแอปทั้งหมดที่มีการใช้งานสิทธิ์นี้ ให้ผู้ใช้ตรวจสอบแอปเหล่านั้นแล้วกดเลือกแอปเพื่อเข้าไปปิดตัวเลือก "อนุญาตให้แสดงทับแอปอื่นๆ" ด้วยตัวเอง
 
-<img width="1000" height="574" alt="ตัวอย่างการปิดใช้งานแสดงทับบนแอปอื่นๆ ในแอปใด ๆ" src="https://github.com/user-attachments/assets/a517d4ed-4631-474b-88ca-54eb71a01c9d" />
+<img width="1000" alt="ตัวอย่างการปิดใช้งานแสดงทับบนแอปอื่นๆ ในแอปใด ๆ" src="https://github.com/user-attachments/assets/a517d4ed-4631-474b-88ca-54eb71a01c9d" />
 
 แต่ถ้าเป็นแอปที่ไม่รู้จักหรือไม่ปลอดภัย ให้ลบแอปออกจากเครื่องแทน แต่ถ้าหาแอปดังกล่าวไม่เจอ ให้ดูที่หัวข้อ "การใช้แอปรวมมิจเพื่อเข้าหน้าลบแอป"
 
@@ -65,11 +65,11 @@
 
 เมื่อแอปรวมมิจตรวจพบแอปที่มีฟีเจอร์ที่เข้าข่ายตามที่กำหนด จะแสดงชื่อแอปดังกล่าวควบคู่กับ Package Name เสมอ แล้วนำไปค้นหาในหน้า "แอปในเครื่อง" (Installed App) ของแอปรวมมิจได้
 
-<img width="600" height="232" alt="ตัวอย่างแอปที่ชื่อ Custom Notification และมี Package Name เป็น dev.akexorcist.customnotification" src="https://github.com/user-attachments/assets/78d4688b-7550-4962-9b14-19af8122f46f" />
+<img width="600" alt="ตัวอย่างแอปที่ชื่อ Custom Notification และมี Package Name เป็น dev.akexorcist.customnotification" src="https://github.com/user-attachments/assets/78d4688b-7550-4962-9b14-19af8122f46f" />
 
 เมื่อหาแอปในรายชื่อเจอแล้ว ให้กดเลือกที่แอปนั้นเพื่อแสดงข้อมูล และในหน้าต่างข้อมูลแอปให้กดปุ่ม "ดูข้อมูล"​ หรือ "App info" เพื่อเข้าหน้าลบแอปในระบบแอนดรอยด์
 
-<img width="1200" height="866" alt="ตัวอย่างการใช้แอปรวมมิจเพื่อเข้าหน้าลบแอปที่ต้องการ" src="https://github.com/user-attachments/assets/4198bf25-0ad3-41e6-9dc5-20f8ba8e7b58" />
+<img width="1200" alt="ตัวอย่างการใช้แอปรวมมิจเพื่อเข้าหน้าลบแอปที่ต้องการ" src="https://github.com/user-attachments/assets/4198bf25-0ad3-41e6-9dc5-20f8ba8e7b58" />
 
 จากนั้นให้กดปุ่ม "ถอนการติดตั้ง" หรือ "Uninstall" เพื่อลบแอปออกจากเครื่อง
 
