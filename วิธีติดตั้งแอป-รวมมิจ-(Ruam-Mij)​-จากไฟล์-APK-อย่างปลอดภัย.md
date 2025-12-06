@@ -2,7 +2,7 @@
 
 1. **ดาวน์โหลดไฟล์ APK** — เริ่มต้นด้วยการดาวน์โหลดไฟล์ APK ของ[แอปรวมมิจเวอร์ชันล่าสุดจากหน้า GitHub Release โดยตรง](https://github.com/akexorcist/ruam-mij-android/releases)
 
-<img width="800" height="591" alt="ตัวอย่างการดาวน์โหลดไฟล์ APK จาก GitHub Release" src="https://github.com/user-attachments/assets/563c66f3-425c-4db9-a19b-47342cb3a40a" />
+<img width="800" alt="ตัวอย่างการดาวน์โหลดไฟล์ APK จาก GitHub Release" src="https://github.com/user-attachments/assets/563c66f3-425c-4db9-a19b-47342cb3a40a" />
 
 2. **การขอสิทธิ์เพื่อติดตั้ง** — เมื่อดาวน์โหลดเสร็จแล้ว ให้กดเปิดไฟล์ APK เพื่อทำการติดตั้ง ไม่ว่าจะเปิดผ่านแอป Google Chrome, Web Browser, หรือ File Manager ระบบแอนดรอยด์จะแสดงหน้าต่างขออนุญาตเพื่อติดตั้งไฟล์ APK ก่อน (สิทธิ์มีชื่อว่า “ติดตั้งแอปที่ไม่รู้จัก” หรือ “Install unknown apps”)
 
